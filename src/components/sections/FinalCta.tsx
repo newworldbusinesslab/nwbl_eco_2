@@ -11,13 +11,14 @@ export function FinalCta() {
           id="next-step-heading"
           className="text-3xl font-semibold text-white md:text-5xl"
         >
-          Ready for the agent gauntlet.
+          Find out what to fix first.
         </h2>
         <p className="mx-auto mt-4 max-w-2xl text-base leading-7 text-zinc-300">
-          This v2 spine has passed ANCHOR-13, GLASSFORGE, SHIPRIGHT, VANTA-9,
-          ECHO-VOW, ADA-SENTINEL, Gemini audit, CODEX-BRIDGE packaging, and is
-          ready for final Puka Prime sign-off.
+          We review your public website and business listings, then explain which changes could make it easier for customers to reach you.
         </p>
+        <a href="/beach-street" className="mt-6 inline-block rounded-2xl bg-cyan-300 px-6 py-3 font-semibold text-zinc-950 hover:bg-cyan-200">
+          Get a Free Digital Audit
+        </a>
       </div>
     </section>
   );
