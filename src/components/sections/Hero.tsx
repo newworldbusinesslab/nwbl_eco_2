@@ -24,25 +24,24 @@ export function Hero() {
             </p>
 
             <p className="mt-4 max-w-3xl text-base leading-7 text-zinc-200 sm:text-lg">
-              Placeholder description: AI-guided strategy, websites, marketing,
-              forecasting, creative production, compliance support, and launch
-              systems for builders ready to enter the Lab.
+              We help local businesses improve how customers find and contact them online.
+              Start with a free digital audit and get a short list of fixes you can act on.
             </p>
 
             <div className="mt-8 flex flex-col gap-4 sm:flex-row">
               <a
-                href="#lab-walkthrough"
+                href="/beach-street"
                 className="inline-flex items-center justify-center gap-2 rounded-2xl bg-cyan-300 px-6 py-3 font-semibold text-zinc-950 transition hover:bg-cyan-200"
               >
-                Enter the Lab
+                Get a Free Digital Audit
                 <ArrowRight className="h-4 w-4" aria-hidden="true" />
               </a>
 
               <a
-                href="#ecosystem"
+                href="#lab-walkthrough"
                 className="inline-flex items-center justify-center gap-2 rounded-2xl border border-white/20 bg-white/5 px-6 py-3 font-semibold text-white transition hover:bg-white/10"
               >
-                Explore the Ecosystem
+                Walk Through the Lab
               </a>
             </div>
           </div>

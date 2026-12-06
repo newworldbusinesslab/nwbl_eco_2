@@ -125,17 +125,17 @@ export const cardGroups: EcosystemGroup[] = [
       },
       {
         name: "Research & Development",
-        status: "Core Division in Development",
+        status: "Active Research Division",
         badgeType: "research",
         category: "Future-Facing Exploration Engine",
         icon: "FlaskConical",
-        cta: "Research Expeditions Coming Soon",
+        cta: "Explore Research & Development",
         route: "/divisions/research-development",
-        visibility: "future",
+        visibility: "public",
         visualTier: "standard",
         visualSlotId: "research-development-visual",
         description:
-          "The R&D Division studies and tests emerging ideas across business, AI, quantum mechanics, science, economics, automation, future industries, historical systems, civilization-scale design patterns, and unconventional theories with practical potential.",
+          "The R&D Division tests mathematical and engineering claims, evaluates agent governance, and studies historical technologies and cultural records.",
         highlights: [
           "Guided research expeditions",
           "Future trend discovery",
