@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Research &amp; Development | NWBL</title>
+<style>*{box-sizing:border-box}body{margin:0;background:#0c131a;color:#f3f4ef;font:1.1rem/1.6 system-ui}header,main{max-width:64rem;margin:auto;padding:2rem}header{border-bottom:1px solid #495965}small{color:#9ce6ce;letter-spacing:.09em}h1{font-size:clamp(2rem,7vw,4.3rem);line-height:1.05;max-width:18ch}a{color:#a4efd4}article{border:1px solid #566770;border-radius:1rem;padding:1.5rem}a:focus-visible{outline:3px solid white;outline-offset:4px}</style>
+<header>New World Business Lab</header><main id="page"></main><script>
+const labs=[{id:'quantum-computing',name:'Quantum Computing Scientific Lab',scope:'A dedicated scientific lab for quantum computation, including circuits, algorithms, and computational models.'}];
+// Append only founder-cleared public records here after proof, verification and submission.
+// Keep private review records and files outside the website and its build inputs.
+const releases=[];
+const page=document.querySelector('main');
+function add(parent,tag,value){const el=document.createElement(tag);el.textContent=value;parent.append(el);return el}
+function link(parent,label,hash){add(parent,'a',label).href=hash}
+function render(){page.replaceChildren();const key=location.hash.slice(1);const lab=labs.find(x=>x.id===key);
+if(!key){document.title='Research & Development | NWBL';add(page,'small','NWBL / RESEARCH');add(page,'h1','Research & Development');add(page,'h2','Scientific labs');for(const lab of labs){const card=add(page,'article','');add(card,'h3',lab.name);add(card,'p',lab.scope);link(card,'Enter '+lab.name,'#'+lab.id)}}
+else if(lab){document.title=lab.name+' | NWBL';link(page,'← Research & Development','#');add(page,'h1',lab.name);add(page,'p',lab.scope);for(const item of releases.filter(x=>x.lab===key)){const card=add(page,'article','');add(card,'h2',item.title);add(card,'p',item.summary)}}
+else {add(page,'h1','Page unavailable');link(page,'Return to Research & Development','#')}
+const heading=page.querySelector('h1');heading.tabIndex=-1;if(render.ready)heading.focus();render.ready=true}
+addEventListener('hashchange',render);render();</script></html>
